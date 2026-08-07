@@ -1,0 +1,6 @@
+{
+  "name": "인크루트 x 바로코칭 합격 처방 패키지",
+  "description": "인크루트의 방대한 데이터 진단과 바로코칭의 1:1 취업 컨설팅이 결합된 합격 처방 패키지 랜딩페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
